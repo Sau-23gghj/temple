@@ -1,0 +1,56 @@
+
+#id li{
+    font-size:large;
+     border-bottom:1px solid rgb(90, 87, 87);
+     padding: 5px;
+     font-family: "Baloo Bhaijaan 2", serif;
+      box-sizing:border-box;
+ }
+ .active{
+    color:rgb(239, 190, 11);
+    text-decoration: underline;
+    
+ }
+ #bg{
+   position: relative;
+   background-repeat: no-repeat;
+   background-position: center;
+   background-size:100% 100%;
+   background-image:url("https://t3.ftcdn.net/jpg/03/28/37/88/240_F_328378821_1RfcThCfBbHw03XKqwMP1YwqLOiAKC9B.jpg");
+ }
+#carusel{
+   width: 100%;
+   height: 85vh;
+   position: relative;
+   background-repeat: no-repeat;
+   background-position: center;
+   background-size:100% 100%;
+   box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+   background-image:url("https://media.istockphoto.com/id/485020819/photo/buddha-statue.jpg?s=612x612&w=0&k=20&c=PW4zEoNNeZa7N_uAXNWWqUw8xUD6L9CJHQpu-4AiMLw=");
+   animation: changebg 20s linear infinite;
+   }
+   @keyframes changebg{
+      0%{
+         background-image:url("https://media.istockphoto.com/id/485020819/photo/buddha-statue.jpg?s=612x612&w=0&k=20&c=PW4zEoNNeZa7N_uAXNWWqUw8xUD6L9CJHQpu-4AiMLw=");
+      }
+      25%{
+         background-image:url("https://media.istockphoto.com/id/528043382/photo/buddha-statue-with-sun.jpg?s=612x612&w=0&k=20&c=zJjGmRMjrX7C3YoEZ-EYQEH4B568oM1oSniXY4_qmpQ=");
+      }
+      50%{
+         background-image:url("https://media.istockphoto.com/id/1283640366/video/drone-view-of-the-big-buddha-is-lit-in-the-evening.jpg?s=640x640&k=20&c=5pMD_VF7JrAttfZGiscRd__EmNulqXbxRHqdZ_20zAs=");
+      }
+      75%{
+         background-image:url("https://media.istockphoto.com/id/472719809/video/monk-liegender_buddha5.jpg?s=640x640&k=20&c=pCsO_EZkKwqysuy1gnt_UsCXtXQPQhwBzuqjKRKbzlU=");
+      }
+      100%{
+         background-image:url("https://media.istockphoto.com/id/472719809/video/monk-liegender_buddha5.jpg?s=640x640&k=20&c=pCsO_EZkKwqysuy1gnt_UsCXtXQPQhwBzuqjKRKbzlU=");
+      }
+   }
+ .slick-slide > div{
+   margin:4px;
+ }
+ #ul li{
+   padding-top: 12px;
+   font-size:16px;
+   font-family: sans-serif;
+ }
